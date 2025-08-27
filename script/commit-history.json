@@ -171,12 +171,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "c6889120d6daf71c7587d6c2388e301528c90aab",
     "author": "Caleb",
     "commit": {
       "date": "2025-08-27T19:22:29.000Z",
       "message": "Feat: retorna la secuencia completa hasta 10",
-      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/c6889120d6daf71c7587d6c2388e301528c90aab"
     },
     "stats": {
       "total": 14,
@@ -186,6 +186,25 @@
     },
     "coverage": 100,
     "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Caleb",
+    "commit": {
+      "date": "2025-08-27T19:26:08.000Z",
+      "message": "Feat: retorna la secuencia completa y correcta hasta N",
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+    },
+    "stats": {
+      "total": 10,
+      "additions": 8,
+      "deletions": 2,
+      "date": "2025-08-27"
+    },
+    "coverage": 100,
+    "test_count": 11,
     "failed_tests": 0,
     "conclusion": "success"
   }

@@ -11,9 +11,11 @@ function getFizzBuzzValue(n){
      return n.toString();
 }
 function generateFizzBuzzSequence(limit) {
-    const result=["1", "2", "Fizz", "4", "Buzz", "Fizz", "7", "8", "Fizz", "Buzz"]
+    const result=[]
+    for (let i = 1; i <= limit; i++) {
+        result.push(getFizzBuzzValue(i));
+    }
     return result;
-
 }
 
 export {getFizzBuzzValue, generateFizzBuzzSequence} ;
