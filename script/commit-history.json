@@ -19,12 +19,12 @@
     "conclusion": "failure"
   },
   {
-    "sha": "HEAD",
+    "sha": "69a7f02170ca3c18db1a8ec53e76196babfe0512",
     "author": "Caleb",
     "commit": {
       "date": "2025-08-27T18:56:44.000Z",
       "message": "Feat: retorna el mismo numero cuando se envia",
-      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/69a7f02170ca3c18db1a8ec53e76196babfe0512"
     },
     "stats": {
       "total": 7,
@@ -34,6 +34,25 @@
     },
     "coverage": 100,
     "test_count": 3,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Caleb",
+    "commit": {
+      "date": "2025-08-27T19:00:16.000Z",
+      "message": "Feat: cuando se envia el numero 3 retorna 3",
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 6,
+      "deletions": 0,
+      "date": "2025-08-27"
+    },
+    "coverage": 100,
+    "test_count": 4,
     "failed_tests": 0,
     "conclusion": "success"
   }
