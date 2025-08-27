@@ -20,6 +20,9 @@ describe("FizzBuzz", ()=> {
     it("Deberia retornar Buzz cuando se envia cualquier multiplo de 5", () => {
             expect(getFizzBuzzValue(10)).toBe("Buzz")
     });
+    it("Deberia retornar FizzBuzz cuando se envia el numero 15", () => {
+            expect(getFizzBuzzValue(15)).toBe("FizzBuzz")
+    });
 
 
 });
