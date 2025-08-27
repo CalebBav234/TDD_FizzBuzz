@@ -9,7 +9,7 @@ describe("FizzBuzz", ()=> {
             expect(getFizzBuzzValue(2)).toBe("2")
     });
     it("Deberia retornar Fizz cuando se envia el numero 3", () => {
-            expect(getFizzBuzzValue(3)).toBe("3")
+            expect(getFizzBuzzValue(3)).toBe("Fizz")
     });
 
 });
