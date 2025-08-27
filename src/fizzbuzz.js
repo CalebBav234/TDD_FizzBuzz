@@ -1,4 +1,4 @@
-function getFizzBuzzValue(){
-    return 1;
+function getFizzBuzzValue(n){
+     return n.toString();
 }
 export default getFizzBuzzValue;

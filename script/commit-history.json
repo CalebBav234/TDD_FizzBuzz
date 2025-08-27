@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "d06bd53dda2742f458dbddc2bba793dc55c71956",
     "author": "Caleb",
     "commit": {
       "date": "2025-08-27T18:52:59.000Z",
       "message": "Feat: la operacion devolver 1 cuando se pasa 1 se implemento",
-      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/d06bd53dda2742f458dbddc2bba793dc55c71956"
     },
     "stats": {
       "total": 19,
@@ -17,5 +17,24 @@
     "test_count": 2,
     "failed_tests": 1,
     "conclusion": "failure"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Caleb",
+    "commit": {
+      "date": "2025-08-27T18:56:44.000Z",
+      "message": "Feat: retorna el mismo numero cuando se envia",
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+    },
+    "stats": {
+      "total": 7,
+      "additions": 5,
+      "deletions": 2,
+      "date": "2025-08-27"
+    },
+    "coverage": 100,
+    "test_count": 3,
+    "failed_tests": 0,
+    "conclusion": "success"
   }
 ]
