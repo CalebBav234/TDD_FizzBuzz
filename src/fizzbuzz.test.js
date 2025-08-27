@@ -1,4 +1,4 @@
-import getFizzBuzzValue from "./fizzbuzz";
+import {getFizzBuzzValue, generateFizzBuzzSequence} from "./fizzbuzz";
 
 
 describe("FizzBuzz", ()=> {
@@ -26,6 +26,8 @@ describe("FizzBuzz", ()=> {
     it("Deberia retornar FizzBuzz cuando se envia cualquier multiplo de 5 y 3", () => {
             expect(getFizzBuzzValue(30)).toBe("FizzBuzz")
     });
-
+    it("genera la secuencia completa hasta 10", () => {
+           expect(generateFizzBuzzSequence(10)).toEqual(["1", "2", "Fizz", "4", "Buzz", "Fizz", "7", "8", "Fizz", "Buzz"]);
+    });
 
 });
