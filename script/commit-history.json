@@ -57,12 +57,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "26bfdc3882552b9fcf9dd145ec39a8ceec5d5ba1",
     "author": "Caleb",
     "commit": {
       "date": "2025-08-27T19:02:05.000Z",
       "message": "Feat: cuando se envia el numero 3 retorna Fizz",
-      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/26bfdc3882552b9fcf9dd145ec39a8ceec5d5ba1"
     },
     "stats": {
       "total": 4,
@@ -72,6 +72,25 @@
     },
     "coverage": 100,
     "test_count": 4,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Caleb",
+    "commit": {
+      "date": "2025-08-27T19:04:14.000Z",
+      "message": "Feat: retorna fizz con cualquier multiplo de 3",
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+    },
+    "stats": {
+      "total": 6,
+      "additions": 5,
+      "deletions": 1,
+      "date": "2025-08-27"
+    },
+    "coverage": 100,
+    "test_count": 5,
     "failed_tests": 0,
     "conclusion": "success"
   }
