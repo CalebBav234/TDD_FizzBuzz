@@ -1,19 +1,52 @@
 <!DOCTYPE html>
-<html xml:lang="es">
-  <head>
-    <title>Sumador</title>
-  </head>
-  <body>
-    <h1>Sumador</h1>
-    <form id="sumar-form">
-      <label for="primer-numero">Primer número:</label>
-      <input type="number" id="primer-numero" />
-      <label for="segundo-numero">Segundo número:</label>
-      <input type="number" id="segundo-numero" />
-      <input type="submit" value="Sumar" id="sumar-button" />
-    </form>
-    <div id="resultado-div"></div>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FizzBuzz TDD</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    input {
+      margin-right: 0.5rem;
+      width: 100px;
+      padding: 0.25rem;
+    }
+    button {
+      padding: 0.3rem 0.6rem;
+    }
+    #outputContainer {
+      margin-top: 1rem;
+      border-top: 1px solid #ccc;
+      padding-top: 1rem;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin: 0.25rem 0;
+      padding: 0.2rem;
+      background: #f9f9f9;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>FizzBuzz Output</h1>
+  <div>
+    <input type="number" id="limit" placeholder="Enter number" />
+    <button onclick="runFizzBuzz()">Run FizzBuzz</button>
+  </div>
 
-    <script type="module" src="./src/presenter.js"></script>
-  </body>
+  <div id="outputContainer">
+    <h2>Result:</h2>
+    <ul id="output"></ul>
+  </div>
+  <script type="module" src="./src/presenter.js"></script>
+</body>
 </html>
