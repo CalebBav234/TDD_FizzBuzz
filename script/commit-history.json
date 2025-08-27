@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Caleb",
+    "commit": {
+      "date": "2025-08-27T18:52:59.000Z",
+      "message": "Feat: la operacion devolver 1 cuando se pasa 1 se implemento",
+      "url": "https://github.com/CalebBav234/TDD_FizzBuzz/commit/HEAD"
+    },
+    "stats": {
+      "total": 19,
+      "additions": 17,
+      "deletions": 2,
+      "date": "2025-08-27"
+    },
+    "coverage": 100,
+    "test_count": 2,
+    "failed_tests": 1,
+    "conclusion": "failure"
+  }
+]
